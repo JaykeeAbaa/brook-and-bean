@@ -1,0 +1,14 @@
+{
+  "name": "brook-and-bean-coffee",
+  "version": "1.0.0",
+  "description": "Brook & Bean - Neighborhood Coffee Shop Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "serve .",
+    "build": "echo 'Static site - no build needed'",
+    "start": "serve ."
+  },
+  "keywords": ["coffee", "cafe", "website", "static"],
+  "author": "Your Name",
+  "license": "MIT"
+}
